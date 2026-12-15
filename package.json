@@ -1,0 +1,21 @@
+{
+  "name": "x-reply-preloader",
+  "version": "1.0.0",
+  "description": "Smart background reply preloader userscript for X (Twitter) with dwell/hover triggers and rate-limit protection",
+  "license": "GPL-3.0-only",
+  "author": "Ouyang-Yu",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ouyang-Yu/x-reply-preloader.git"
+  },
+  "homepage": "https://github.com/Ouyang-Yu/x-reply-preloader#readme",
+  "bugs": {
+    "url": "https://github.com/Ouyang-Yu/x-reply-preloader/issues"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node --check x-reply-preloader.user.js",
+    "test": "node --test test/*.test.mjs"
+  }
+}
