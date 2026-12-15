@@ -29,7 +29,8 @@
 
 1. 在浏览器安装 [Tampermonkey](https://www.tampermonkey.net/)（或 Violentmonkey 等兼容管理器）。
 2. 选择以下任一方式安装：
-   - **GitHub 直链一键安装**：[点击安装 `x-reply-preloader.user.js`](https://raw.githubusercontent.com/Ouyang-Yu/x-reply-preloader/main/x-reply-preloader.user.js)
+   - **Greasy Fork 一键安装（推荐）**：[X 评论区预加载器 (Greasy Fork)](https://greasyfork.org/zh-CN/scripts/610996-x-reply-preloader)
+   - **GitHub 直链安装**：[点击安装 `x-reply-preloader.user.js`](https://raw.githubusercontent.com/Ouyang-Yu/x-reply-preloader/main/x-reply-preloader.user.js)
    - **本地文件导入**：下载本仓库根目录的 [`x-reply-preloader.user.js`](./x-reply-preloader.user.js) 并导入到油猴管理器。
 3. 刷新 `https://x.com` 或 `https://twitter.com` 即可自动生效。
 
